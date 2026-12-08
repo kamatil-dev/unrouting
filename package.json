@@ -28,8 +28,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsdown",
-    "dev": "node init && vitest dev",
+    "build": "tsdown",
+    "dev": "vitest dev",
     "lint": "eslint .",
     "prepare": "simple-git-hooks",
     "prepack": "pnpm build",
